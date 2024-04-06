@@ -1,0 +1,1 @@
+We use Github Packages to create and manage docker images for this repository. To deploy the latest main branch, simply run `docker compose -f docker-compose-deploy.yml --env-file .env up -d` with a .env file and the `docker-compose-deploy.yml` from the repository to pull from github packages. 
