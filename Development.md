@@ -26,3 +26,16 @@ pnpm run generate
 
 5. At the project root, run `pnpm run start-dev`
 6. If running for the first time, populate the postgres docker volume with `pnpm run migrate:reset`
+
+# Development Information
+- Lerna: to manage our build system
+## Frontend
+- Vite: Frontend build tool
+- Vitest: Testing library 
+- Ant Design: Component library
+## Backend
+- Prisma: ORM 
+- PostgresDB
+- Casl: Access management
+- Express: Server
+- Grammy: Telegram integration
