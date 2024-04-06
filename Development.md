@@ -7,7 +7,7 @@ DATABASE_URL=postgresql://user:password@localhost:5432/trofos?schema=public
 POSTGRES_USER=user
 POSTGRES_PASSWORD=password
 POSTGRES_DB=trofos
-TELEGRAM_TOKEN=6792740623:AAHzR6SqBqcaQd3kshpCJ_7qUPczTDpa1FA
+TELEGRAM_TOKEN=tokenhere
 ```
 
 
